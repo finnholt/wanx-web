@@ -1,0 +1,19 @@
+[project]
+name = "wanx-web"
+version = "0.1.0"
+description = "Web UI for wan2.7-videoedit person replacement (multi-task concurrent)"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.30.0",
+    "python-multipart>=0.0.9",
+    "aiosqlite>=0.20.0",
+    "dashscope>=1.20.0",
+    "python-dotenv>=1.0.0",
+    "httpx[socks]>=0.27.0",
+    "sse-starlette>=2.1.0",
+    "oss2>=2.18.0",
+]
+
+[tool.uv]
+package = false

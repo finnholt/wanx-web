@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1d222d"/>
+      <stop offset="100%" stop-color="#0f1115"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
+  <!-- two overlapping faces hinting at "person swap" -->
+  <circle cx="24" cy="28" r="10" fill="#6aa6ff" opacity="0.9"/>
+  <circle cx="40" cy="36" r="10" fill="#4ade80" opacity="0.85"/>
+  <!-- swap arrows -->
+  <path d="M19 47 h26 l-4 -4 M45 47 l-4 4" stroke="#e7e9ee" stroke-width="2.2"
+        stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.75"/>
+</svg>
